@@ -61,6 +61,9 @@ brown_signs <- brown_signs %>%
 brown_signs$distance_km <- NA_real_
 brown_signs$duration_min <- NA_real_
 
+#new url to get calculations working
+options(openrouteservice.url = "https://api.heigit.org/openrouteservice")
+
 # Loop through all rows
 for (i in seq_len(nrow(brown_signs))) {
   message(paste("Processing:", brown_signs$Attraction[i]))
